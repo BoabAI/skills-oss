@@ -1,0 +1,5 @@
+{
+  "name": "markdown-to-pdf",
+  "description": "Convert Markdown files to professional PDF documents with a purple theme. Uses Puppeteer, markdown-it and highlight.js. Optional logo and signature.",
+  "version": "2.1.0"
+}

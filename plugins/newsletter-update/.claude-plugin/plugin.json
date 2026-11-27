@@ -1,0 +1,5 @@
+{
+  "name": "newsletter-update",
+  "description": "Generate a fortnightly (or custom range) newsletter/activity update by pulling Microsoft 365 calendar events and email activity via the m365 CLI. Summarises live projects, consultations, outreach, team, and housekeeping into a tight markdown report.",
+  "version": "1.0.0"
+}

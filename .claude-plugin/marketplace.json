@@ -1,0 +1,68 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "boabai-skills",
+  "description": "Production-tested Claude Code skills from BoabAI",
+  "owner": {
+    "name": "BoabAI"
+  },
+  "plugins": [
+    {
+      "name": "markdown-to-pdf",
+      "source": "./plugins/markdown-to-pdf",
+      "description": "Convert Markdown files to styled PDF documents with Puppeteer, markdown-it and highlight.js. Purple theme, optional logo and signature.",
+      "version": "2.1.0",
+      "author": {
+        "name": "BoabAI"
+      },
+      "license": "MIT",
+      "keywords": [
+        "pdf",
+        "markdown",
+        "conversion",
+        "puppeteer",
+        "document"
+      ],
+      "category": "document"
+    },
+    {
+      "name": "html-to-pdf",
+      "source": "./plugins/html-to-pdf",
+      "description": "Convert HTML files to PDF with full color and formatting preservation using Puppeteer and system Chrome. Supports complex CSS (variables, flexbox, grid) and modern styling.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BoabAI"
+      },
+      "license": "MIT",
+      "keywords": [
+        "pdf",
+        "html",
+        "conversion",
+        "puppeteer",
+        "chrome",
+        "document"
+      ],
+      "category": "document"
+    },
+    {
+      "name": "newsletter-update",
+      "source": "./plugins/newsletter-update",
+      "description": "Generate a fortnightly (or custom range) newsletter/activity update by pulling Microsoft 365 calendar events and email activity via the m365 CLI. Summarises live projects, consultations, outreach, team, and housekeeping into a tight markdown report. Org-agnostic; optional local context file for client/team naming.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BoabAI"
+      },
+      "license": "MIT",
+      "keywords": [
+        "newsletter",
+        "m365",
+        "microsoft-365",
+        "calendar",
+        "email",
+        "outlook",
+        "summary",
+        "report"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "html-to-pdf",
+  "description": "Convert HTML files to PDF with full color and formatting preservation using Puppeteer and system Chrome. Supports complex CSS (variables, flexbox, grid) and modern styling.",
+  "version": "1.0.0"
+}
