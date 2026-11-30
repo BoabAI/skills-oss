@@ -11,9 +11,25 @@ Small, generic [Claude Code](https://docs.anthropic.com/en/docs/claude-code) plu
 ## Install
 
 ```bash
-/plugin marketplace add BoabAI/skills
+/plugin marketplace add BoabAI/skills-oss
 /plugin install markdown-to-pdf@boabai-skills
 ```
+
+## Standalone skills
+
+Plain [skills](https://docs.anthropic.com/en/docs/claude-code/skills) in `skills/`. Copy any folder into `~/.claude/skills/`.
+
+| Skill | What it does |
+|-------|--------------|
+| `elevenlabs-voice-tags` | Audio tags and SSML for ElevenLabs voiceover scripts |
+| `grill-me` | Stress-test a plan by interview |
+| `mcp-manager` | Install and configure MCP servers |
+| `n8n-expert` | n8n workflow automation notes |
+| `nanobanana` | Gemini image generation (needs `GEMINI_API_KEY` in the environment) |
+| `sembly-mcp` | Use the Sembly MCP server |
+| `supabase-azure-auth` | Supabase Auth with Azure AD / Entra ID SSO |
+| `word-paste-html` | HTML that pastes cleanly into Word and Outlook |
+| `zapier-export` | Export Zapier Zap configurations as JSON |
 
 ## Prerequisites
 

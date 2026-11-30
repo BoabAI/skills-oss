@@ -20,7 +20,7 @@ The skill runs a preflight that checks all three and stops with an actionable me
 ## Install (Claude Code)
 
 ```bash
-/plugin marketplace add BoabAI/skills
+/plugin marketplace add BoabAI/skills-oss
 /plugin install newsletter-update@boabai-skills
 ```
 
